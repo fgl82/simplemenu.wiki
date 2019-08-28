@@ -5,10 +5,10 @@ Controls:
 - A launch game
 - TA next section
 - TB overclocking, underclocking, normal (cyclic)
+- R go into or exit the favorites screen
 - Start outside favorites adds a game to favorites
 - Start in favorites removes the game from favorites
-- R go into or exit the favorites screen
-- start + select shutdown
+- Start + select shutdown
 
 Notes:
 - Sections need to be added manually in the config file, the numbers at the end are the colors of the header, footer, body and associated text, in rgb form.
