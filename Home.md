@@ -8,6 +8,7 @@ Controls:
 - R: go into or exit the favorites screen
 - Start outside favorites: adds a game to favorites
 - Start in favorites: removes the game from favorites
+- Select: switch between menu and artwork modes
 - Start + Select: shutdown
 
 Notes:
