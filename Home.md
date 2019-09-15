@@ -1,4 +1,4 @@
-# simplemenu
+# Simple Menu
 Simple launcher for the new bittboy.
 
 Controls:
