@@ -15,6 +15,7 @@ Controls:
   - +Right: next section.
   - +Up: previous letter.
   - +Down: next letter.
+- If on Pocket Go L and R can be used in place of A+LEFT and A+RIGHT.
 - R: go into or exit the favorites screen.
 - Start: cycle through overclocking (798), underclocking(408) and normal(702).
 - Select+Start: shut down.
