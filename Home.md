@@ -1,7 +1,10 @@
 # Simple Menu
 Simple launcher for the new bittboy.
 
+Note: for RG-300, TA = A, A = B, B = X and TB = Y
+
 Controls:
+
 - TB: switch between menu and screenshot modes.
 - TA: launch game.
 - B, in favorites: removes the game from favorites.
@@ -15,14 +18,14 @@ Controls:
   - +Right: next section.
   - +Up: previous letter.
   - +Down: next letter.
-- If on Pocket Go L and R can be used in place of A+LEFT and A+RIGHT.
+  - +Select: random select.
+- If on Pocket Go or RG300, L and R can be used in place of A+LEFT and A+RIGHT to do a quick switch with no logo.
 - R: go into or exit the favorites screen.
-- Start: cycle through overclocking (798), underclocking(408) and normal(702).
+- Start: cycle through overclocking, underclocking and normal.
 - Select+Start: shut down.
 
 Notes:
 - Screen captures should be inside the rom folder, have the same name as their companion rom and the "png" extension.
-- Sections need to be added manually in the config file, the numbers at the end are the colors of the header background, header text, body background, body text, highlighted text background and highlighted text foreground, expressed in RGB form.
+- Sections need to be added manually in the config file, the numbers at the end are the colors of the header background, header text, body background, body text, highlighted text background and highlighted text foreground, expressed in RGB form (3 numbers for each color).
 - Don't delete or modify the Scripts or Favorites (9999 in 1) sections; that will definitely break it.
-- At this point, no command line parameters are supported.
-- Favorites are only written if they were changed and, even then, only when launching a game or quitting the menu, to minimize writes to the sd card.
+- Favorites are saved, if they were changed, both when launching a game or quitting the menu.
