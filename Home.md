@@ -1,25 +1,25 @@
 # Simple Menu
 Simple launcher for the new bittboy.
 
-Note: for RG-300, TA = A, A = B, B = X and TB = Y
+Note: for RG-300, TA = A, A = B, B = X and TB = Y.
 
 Controls:
 
 - TB: switch between menu and screenshot modes.
 - TA: launch game.
-- B, in favorites: removes the game from favorites.
 - B, outside of favorites: adds a game to favorites.
+- B, inside the favorites section: removes the game from favorites.
 - Left: previous 10 games.
 - Right: next 10 games.
 - Up: previous game.
 - Down: next game.
-- A: hotkey 
+- A: hotkey (hold)
   - +Left: previous section.
   - +Right: next section.
   - +Up: previous letter.
   - +Down: next letter.
-  - +Select: random select.
-  - +TB: delete the current rom (WITHOUT ASKING FOR CONFIRMATION!!!).
+  - +Select: random select. Can be used in screenshot mode, shuffling screenshots while it selects the rom, as a nice side effect.
+  - +TB: deletes the current rom WITHOUT ASKING FOR CONFIRMATION.
 - If on Pocket Go or RG300, L and R can be used in place of A+LEFT and A+RIGHT to do a quick switch with no logo.
 - R: go into or exit the favorites screen.
 - Start: cycle through overclocking, underclocking and normal.
