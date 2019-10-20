@@ -7,4 +7,14 @@ Check that the extension of your roms is listed in the section config (for insta
 Make sur e you are not putting spaces between commas (".sfc.smc", good, ".smc, .sfc", bad)
 
 **I only see a black screen when launching SimpleMenu**  
-All your rom paths seem to be wrong and you may also have deleted the scripts/ports and favorites section from sections.cfg
+All your rom paths seem to be wrong or, alternatively, you don't have roms.  
+You may also have deleted the scripts/ports and favorites section.
+Check rom paths and stop fiddling with the sections.cfg so damn much!!! :P
+
+**I see my roms but, when launching them, nothing happens and I get sent back to the menu**  
+Check that both your emulator folder for that section as well as the name of the emulator executable are correct in sections.cfg
+
+**MAME doesn't launch my roms after picking them in SimpleMenu**  
+I know, blame this port of MAME, it won't accept roms as command line parameter and forces you to use its own rom picker
+
+
