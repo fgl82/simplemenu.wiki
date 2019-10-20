@@ -1,3 +1,18 @@
+# The global configuration file
+
+The config.cfg file contains important configurations for the overclocking, underclocking and normal processor frequencies as well as for how many seconds to wait until the screen turns off and the cpu frequency to assign at that time.
+
+`#OC VALUES`  
+`408`  
+`702`  
+`732`  
+`#TIMEOUT`  
+`15`  
+`#CPU FREQ WHEN SLEEPING`  
+`200`
+
+You can change all these values as you wish, but it's best to leave alone the first three frequencies unless you know what you are doing, as the bittboy and pocket go don't accept just any value and may crash if the wrong ones are selected.
+
 # Creating a section
 
 Sections are configured in the sections.cfg file inside of the config folder
@@ -33,18 +48,3 @@ They look like this:
 `./calc`
 
 You can create your own .sh files based on the existing ones, if you add a new game to your collection, and place them on the SCRIPTS folder, from where they will be picked up in the "ports" section of the launcher.
-
-# The global configuration file
-
-The config.cfg file contains important configurations for the overclocking, underclocking and normal processor frequencies as well as for how many seconds to wait until the screen turns off and the cpu frequency to assign at that time.
-
-`#OC VALUES`  
-`408`  
-`702`  
-`732`  
-`#TIMEOUT`  
-`15`  
-`#CPU FREQ WHEN SLEEPING`  
-`200`
-
-You can change all these values as you wish, but it's best to leave alone the first three frequencies unless you know what you are doing, as the bittboy and pocket go don't accept just any value and may crash if the wrong ones are selected.
