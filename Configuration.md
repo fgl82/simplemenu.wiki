@@ -1,6 +1,6 @@
 # The global configuration file
 
-The config.cfg file contains important configurations for the overclocking, underclocking and normal processor frequencies as well as for how many seconds to wait until the screen turns off and the cpu frequency to assign at that time.
+The config.cfg file contains important configurations for the overclocking, underclocking and normal processor frequencies as well as for setting how many seconds to wait until the screen turns off and the cpu frequency to assign at that time.
 
 `#OC VALUES`  
 `408`  
