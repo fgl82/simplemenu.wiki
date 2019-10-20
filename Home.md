@@ -7,4 +7,6 @@ Simple launcher for the new bittboy.
 
 [Configuration](https://github.com/fgl82/simplemenu/wiki/Configuration)
 
+[Troubleshooting](https://github.com/fgl82/simplemenu/wiki/Troubleshooting)
+
 [Important notes](https://github.com/fgl82/simplemenu/wiki/Important-notes)
