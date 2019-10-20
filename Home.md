@@ -5,6 +5,6 @@ Simple launcher for the new bittboy.
 
 [Controls](https://github.com/fgl82/simplemenu/wiki/Controls)
 
-Configuration
+[Configuration](https://github.com/fgl82/simplemenu/wiki/Configuration)
 
 [Important notes](https://github.com/fgl82/simplemenu/wiki/Important-notes)
