@@ -1,10 +1,10 @@
 - Easy rom selection, no file explorers, subfolders or slow load times for big rom collections.
-- Alphabetical navigation (go directly to the next or previous letter)
-- "10 by 10" or "1 by 1" navigation (for when you want to slow down and select a game close to your current position)
-- Recursive rom listing, in case you have your roms organized in subfolders (This effectively lists all your roms in one big list for that console)
+- Alphabetical navigation: go directly to the next or previous letter
+- "10 by 10" or "1 by 1" navigation: for when you want to slow down and select a game close to your current position
+- Recursive rom listing, in case you have your roms organized in subfolders. This effectively lists all your roms in one big list for that console
 - Console agnostic favorites section
 - Alternate "Screenshot" navigation mode, instead of text
-- One touch overclocking and underclocking before launching a game (resets when you come back from the game, so you don't leave it on by default, wasting battery in things that may not need it or not having enough power for things that do)
+- One touch overclocking and underclocking before launching a game. It resets when you come back from the game, so you don't leave it on by default, wasting battery in things that may not need it or not having enough power for things that do
 - Random select, for when you just can't decide what to play
 - Sleep mode, in which the processor is set to a low frequency and the screen is turned off.
 - USB mode **for the RG-300 V1** (Bittboy and pocket go don't have a USB mode and the USB connection doesn't work on RG-300 V2 or IPS versions, even with the default launcher)
