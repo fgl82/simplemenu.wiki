@@ -19,6 +19,7 @@ Controls:
   - +Up: previous letter.
   - +Down: next letter.
   - +Select: random select.
+  - +TB: delete the current rom (WITHOUT ASKING FOR CONFIRMATION!!!).
 - If on Pocket Go or RG300, L and R can be used in place of A+LEFT and A+RIGHT to do a quick switch with no logo.
 - R: go into or exit the favorites screen.
 - Start: cycle through overclocking, underclocking and normal.
