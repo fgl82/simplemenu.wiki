@@ -14,7 +14,7 @@ The config.cfg file contains important configurations for the overclocking, unde
 You can change all these values as you wish, but it's best to leave alone the first three frequencies unless you know what you are doing, as the bittboy and pocket go don't accept just any value and may crash if the wrong ones are selected.
 
 # Screenshots
-Screenshots should be inside the different rom folders, have the same name as their companion rom and the "png" extension. SO, for "MyGame.nes" you should have "MyGame.png" in the same folder as the rom.
+Screenshots should be inside the different rom folders in a subfolder named "media" and must have the same name as their companion rom but with the "png" extension. So, for "MyGame.nes" you should have "MyGame.png" in the same folder as the rom but under the "media" subfolder.
 
 # Creating a section
 
