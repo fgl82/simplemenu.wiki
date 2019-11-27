@@ -1,4 +1,4 @@
-Note: for RG-300, TA = A, A = B, B = X and TB = Y.
+Note: for RG-300/RG-350, TA = A, A = B, B = X and TB = Y.
 
 - TB: switch between menu and screenshot modes.
 - TA: launch game.
@@ -15,7 +15,9 @@ Note: for RG-300, TA = A, A = B, B = X and TB = Y.
   - +Down: next letter.
   - +Select: random select. Can be used in screenshot mode, shuffling screenshots while it selects the rom, as a nice side effect.
   - +TB: deletes the current rom WITHOUT ASKING FOR CONFIRMATION.
+  - +TA: launch the emulator itself instead of a rom (if it supports to be run as a standalone application).
 - If on Pocket Go or RG300, L and R can be used in place of A+LEFT and A+RIGHT to do a quick switch with no logo.
-- R: go into or exit the favorites screen.
-- Start: cycle through overclocking, underclocking and normal.
+- "R"/L2 on RG350: go into or exit the favorites screen.
+- R2, Only for RG350: refreshes the current section. Useful for when you add an opk to the apps folder.
+- Start: cycle through overclocking, underclocking and normal. Doesn't work on the RG-350.
 - Select+Start: shut down.
