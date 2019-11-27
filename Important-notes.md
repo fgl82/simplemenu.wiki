@@ -1,3 +1,2 @@
-- Don't delete or modify the Scripts or Favorites (9999 in 1) sections; that will probably break the launcher.
 - Favorites are saved, if they were changed, both when launching a game or quitting the menu.
-- The menu last state is **only saved when you quit appropriately by going back to the launcher and hitting start+select"**
+- The menu last state is **only saved when you quit appropriately by going back to the launcher and hitting start+select"** although this is not true on the RG-350 version.
