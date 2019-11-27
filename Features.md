@@ -1,8 +1,8 @@
-- Easy rom selection, no file explorers, subfolders or slow load times for big rom collections.
+- Easy rom selection, no file explorers or subfolders to navigate.
 - Alphabetical navigation: go directly to the next or previous letter
 - "10 by 10" or "1 by 1" navigation: for when you want to slow down and select a game close to your current position
 - Recursive rom listing, in case you have your roms organized in subfolders. This effectively lists all your roms in one big list for that console
-- Console agnostic favorites section
+- Console agnostic favorites section.
 - Alternate "Screenshot" navigation mode, instead of text
 - One touch overclocking and underclocking before launching a game. It resets when you come back from the game, so you don't leave it on by mistake
 - Random select, for when you just can't decide what to play
