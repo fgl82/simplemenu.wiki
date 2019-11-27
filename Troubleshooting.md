@@ -15,6 +15,7 @@ Check rom paths and stop fiddling with the sections.cfg so damn much!!! :P
 Check that both your emulator folder for that section as well as the name of the emulator executable are correct in sections.cfg
 
 **MAME doesn't launch my roms after picking them in SimpleMenu**  
-I know, blame this port of MAME, it won't accept roms as command line parameter and forces you to use its own rom picker
+If you are using MAME4All, it won't accept roms as command line parameter and forces you to use its own rom picker
+If Using XMAME, you just need to put an * before the section name.
 
 
