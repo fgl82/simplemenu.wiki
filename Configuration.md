@@ -1,9 +1,8 @@
-# The settings screen
-
-
 # The global configuration file
 
-The config.ini file contains most of configurations not accesible in the settings screen.
+The config.ini file, located in the ~/.simplemenu folder, contains configurations not accessible in the settings screen.
+
+They are  pretty self explanatory, although it's worth pointing out that the numbers seen in the **CONTROLS** section are the ascii key codes.
 
 `[GENERAL]`<br>
 `media_folder = media`<br>
@@ -39,6 +38,16 @@ The config.ini file contains most of configurations not accesible in the setting
 `sleep_speed = 200`<br>
 
 OC values and sleep frequency are not used on the OpenDingux consoles.
+
+# Section groups
+Section groups are a way of grouping, well, sections.
+The important things about section groups are:
+- On themes that allow it, the name of the section group file will be displayed on screen (so CONSOLES.ini will display CONSOLES when switching groups).
+- The names of the sections listed at the top must match with the sections defined below. If we remove a section name from the top list, that section will be hidden
+
+
+# Sections
+. Sections usually mean "a console", so, SNES is a section, NES is also one and so on. There are sections which 
 
 # Screenshots
 Screenshots should be inside the different rom folders in a subfolder named "media" and must have the same name as their companion rom but with the "png" extension. So, for "MyGame.nes" you should have "MyGame.png" in the same folder as the rom but under the "media" subfolder.
