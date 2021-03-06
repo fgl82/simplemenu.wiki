@@ -1,19 +1,44 @@
+# The settings screen
+
+
 # The global configuration file
 
-The config.cfg file contains important configurations for the overclocking, underclocking and normal processor frequencies as well as for setting how many seconds to wait until the screen turns off and the cpu frequency to assign at that time.
+The config.ini file contains most of configurations not accesible in the settings screen.
 
-`#OC VALUES`  
-`408`  
-`702`  
-`732`  
-`#TIMEOUT`  
-`15`  
-`#CPU FREQ WHEN SLEEPING`  
-`200`
+`[GENERAL]`<br>
+`media_folder = media`<br>
+`logging_enabled = 0`<br>
+`cache = 0`<br>
 
-You can change all these values as you wish, but it's best to leave alone the first three frequencies unless you know what you are doing, as the bittboy and pocket go don't accept just any value and may crash if the wrong ones are selected.
+`[SCREEN]`<br>
+`width = 800`<br>
+`height = 600`<br>
+`hdmi_width = 640`<br>
+`hdmi_height = 480`<br>
 
-OC values and sleep freqquency are not used on the RG-350,
+`[CONTROLS]`<br>
+`A = 13`<br>
+`B = 32`<br>
+`X = 127`<br>
+`Y = 8`<br>
+`L1 = 280`<br>
+`L2 = 278`<br>
+`R1 = 281`<br>
+`R2 = 279`<br>
+`UP = 273`<br>
+`DOWN = 274`<br>
+`LEFT = 276`<br>
+`RIGHT = 275`<br>
+`START = 27`<br>
+`SELECT = 303`<br>
+
+`[CPU]`<br>
+`underclocked_speed = 408`<br>
+`normal_speed = 702`<br>
+`overclocked_speed = 798`<br>
+`sleep_speed = 200`<br>
+
+OC values and sleep frequency are not used on the OpenDingux consoles.
 
 # Screenshots
 Screenshots should be inside the different rom folders in a subfolder named "media" and must have the same name as their companion rom but with the "png" extension. So, for "MyGame.nes" you should have "MyGame.png" in the same folder as the rom but under the "media" subfolder.
@@ -44,7 +69,9 @@ The different parts of the section are separated by ";" and are, in order:
 
 # Adding a script to the ports section (NOT FOR RG-350)
 
-Scripts are simple ".sh" files placed inside the SCRIPTS folder, used to launch native applications that are not launched through an emulator.
+Scripts are simple ".sh" files place
+***
+d inside the SCRIPTS folder, used to launch native applications that are not launched through an emulator.
 
 They look like this:
 
@@ -56,3 +83,6 @@ You can create your own .sh files based on the existing ones, if you add a new g
 
 #Adding a gmenu shortcut to the RG-350
 Put any GMenu2x shortcut file inside /home/.simplemenu./scripts and add the ".fgl" extension to it
+***
+
+***
